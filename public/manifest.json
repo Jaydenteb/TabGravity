@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Gravity",
+  "version": "0.1.0",
+  "description": "Turn tab management into a physics simulation where tabs orbit based on usage",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.ts"
+  },
+  "chrome_url_overrides": {
+    "newtab": "src/newtab/index.html"
+  }}

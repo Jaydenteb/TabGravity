@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /b \"d:\\\\NON EDU\\\\TabGravity\")",
+      "Bash(npm install)",
+      "Bash(npm run build:*)",
+      "Bash(powershell -Command \"Compress-Archive -Path ''dist\\\\*'' -DestinationPath ''tab-gravity.zip'' -Force\")",
+      "Bash(dir:*)"
+    ]
+  }
+}
